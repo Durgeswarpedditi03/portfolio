@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  
+  --color-primary-light: #fb7185; /* rose-400 */
+  --color-primary: #f43f5e; /* rose-500 */
+  --color-primary-dark: #e11d48; /* rose-600 */
+  
+  --color-accent-light: #fbbf24; /* amber-400 */
+  --color-accent: #f59e0b; /* amber-500 */
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-rose-400 to-amber-500 bg-clip-text text-transparent;
+  }
+  
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl;
+  }
+  
+  .glow-effect {
+    @apply hover:shadow-[0_0_20px_rgba(244,63,94,0.5)] transition-shadow duration-300;
+  }
+  
+  .section-padding {
+    @apply py-20 px-6 md:px-12 lg:px-24;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-zinc-950 text-zinc-300 font-sans selection:bg-rose-500/30 overflow-x-hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply text-white font-bold tracking-tight;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-zinc-950;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-zinc-800 rounded-full hover:bg-zinc-700;
+}

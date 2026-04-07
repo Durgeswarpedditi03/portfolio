@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Durgeswar Peddinti | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body class="bg-zinc-950 text-zinc-300 font-sans selection:bg-rose-500/30 overflow-x-hidden relative">
+    
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full top-0 z-50 transition-all duration-300 bg-zinc-950/80 backdrop-blur-md border-b border-white/5 py-4">
+      <div class="max-w-7xl mx-auto px-6 md:px-12 flex justify-between items-center">
+        <a href="#home" class="text-2xl font-bold text-white tracking-widest">
+          <span class="text-rose-500">D</span>P
+        </a>
+        
+        <!-- Desktop Menu -->
+        <ul class="hidden md:flex space-x-8 text-sm font-medium">
+          <li><a href="#home" class="nav-link hover:text-rose-400 transition-colors active text-rose-400">Home</a></li>
+          <li><a href="#about" class="nav-link hover:text-rose-400 transition-colors">About</a></li>
+          <li><a href="#education" class="nav-link hover:text-rose-400 transition-colors">Education</a></li>
+          <li><a href="#skills" class="nav-link hover:text-rose-400 transition-colors">Skills</a></li>
+          <li><a href="#projects" class="nav-link hover:text-rose-400 transition-colors">Projects</a></li>
+          <li><a href="#certifications" class="nav-link hover:text-rose-400 transition-colors">Certifications</a></li>
+          <li><a href="#contact" class="nav-link hover:text-rose-400 transition-colors">Contact</a></li>
+        </ul>
+        
+        <!-- Mobile Hamburger -->
+        <button id="mobile-menu-btn" class="md:hidden text-gray-300 hover:text-white focus:outline-none" aria-label="Toggle menu">
+          <i class="fas fa-bars text-2xl"></i>
+        </button>
+      </div>
+      
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="fixed inset-0 bg-zinc-900/95 backdrop-blur-xl z-40 transform translate-x-full transition-transform duration-300 flex flex-col justify-center items-center h-screen hidden">
+        <button id="close-menu-btn" class="absolute top-6 right-6 text-2xl text-gray-400 hover:text-white">
+          <i class="fas fa-times"></i>
+        </button>
+        <ul class="flex flex-col space-y-6 text-xl font-medium text-center">
+          <li><a href="#home" class="mobile-link text-rose-400">Home</a></li>
+          <li><a href="#about" class="mobile-link hover:text-rose-400">About</a></li>
+          <li><a href="#education" class="mobile-link hover:text-rose-400">Education</a></li>
+          <li><a href="#skills" class="mobile-link hover:text-rose-400">Skills</a></li>
+          <li><a href="#projects" class="mobile-link hover:text-rose-400">Projects</a></li>
+          <li><a href="#certifications" class="mobile-link hover:text-rose-400">Certifications</a></li>
+          <li><a href="#contact" class="mobile-link hover:text-rose-400">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-20 px-6 relative overflow-hidden">
+      <!-- Background glow effects -->
+      <div class="absolute top-20 left-10 w-72 h-72 bg-rose-600/20 rounded-full blur-[100px] -z-10"></div>
+      <div class="absolute bottom-10 right-10 w-96 h-96 bg-amber-600/20 rounded-full blur-[120px] -z-10"></div>
+      
+      <div class="max-w-7xl mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center reveal">
+        <div class="flex flex-col space-y-6 text-center md:text-left z-10 text-white">
+          <p class="text-rose-400 font-medium tracking-wide">Hi, my name is</p>
+          <h1 class="text-5xl md:text-7xl font-bold leading-tight">
+            Durgeswar Peddinti.
+          </h1>
+          <h2 class="text-3xl md:text-5xl font-bold text-zinc-400">
+            I build things for the web.
+          </h2>
+          <p class="text-lg text-zinc-400 max-w-xl mx-auto md:mx-0">
+            Full-Stack Developer | AI Enthusiast | C++ Programmer <br><br>
+            <span class="italic text-zinc-300">"Building intelligent solutions with clean code and modern design."</span>
+          </p>
+          
+          <div class="flex flex-col sm:flex-row gap-4 pt-4 justify-center md:justify-start">
+            <a href="#projects" class="px-8 py-3 rounded-full bg-rose-600 hover:bg-rose-500 text-white font-medium transition-colors shadow-[0_0_15px_rgba(79,70,229,0.3)] hover:shadow-[0_0_20px_rgba(79,70,229,0.5)]">
+              View Projects
+            </a>
+            <a href="/resume.pdf" download="Durgeswar_Resume.pdf" class="px-8 py-3 rounded-full border border-rose-500/50 hover:bg-rose-500/10 text-white font-medium transition-colors">
+              Download Resume
+            </a>
+          </div>
+
+        </div>
+        
+        <div class="hidden md:flex justify-center items-center z-10 reveal-right">
+          <div class="relative w-80 h-80 md:w-96 md:h-96 mx-auto">
+            <div class="absolute inset-0 bg-gradient-to-tr from-rose-500 to-amber-500 rounded-full opacity-70 blur-xl"></div>
+            <!-- Avatar Image -->
+            <div class="absolute inset-0 bg-zinc-800 border-4 border-rose-500/50 rounded-full overflow-hidden glass-card flex items-center justify-center shadow-[0_0_30px_rgba(244,63,94,0.3)]">
+              <img src="/photo.png" alt="Durgeswar Peddinti" class="w-full h-full object-cover object-top scale-105">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding bg-zinc-900/50 reveal">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold mb-10 flex items-center">
+          <span class="text-rose-500 font-mono text-xl mr-3">01.</span> About Me
+          <div class="h-[1px] bg-zinc-700 flex-grow ml-6"></div>
+        </h2>
+        
+        <div class="glass-card p-8 md:p-10 leading-relaxed text-lg text-zinc-300 shadow-xl space-y-6 border-l-4 border-l-rose-500">
+          <p>
+            Hello! I'm <span class="text-white font-semibold">Durgeswar Peddinti</span>, a passionate B.Tech Computer Science Engineering student currently studying at Lovely Professional University. I love building things that live on the internet, from robust backend systems to intuitive, beautiful user interfaces.
+          </p>
+          <p>
+            My journey in software engineering has given me a strong foundation in <span class="text-rose-300">C, C++</span>, and <span class="text-rose-300">Data Structures</span>, emphasizing writing highly efficient code. I've expanded my horizons into web development, creating real-time applications and AI-powered solutions.
+          </p>
+          <p>
+            I excel in environments that challenge me with complex problems, bringing a <span class="text-white">problem-solving mindset</span> and a strong belief in <span class="text-white">team collaboration</span> to every project I undertake.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section-padding reveal">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold mb-10 flex items-center">
+          <span class="text-rose-500 font-mono text-xl mr-3">02.</span> Education
+          <div class="h-[1px] bg-zinc-700 flex-grow ml-6"></div>
+        </h2>
+
+        <div class="relative border-l border-zinc-700 ml-4 space-y-10 pl-8 md:pl-10 pb-8 mt-2">
+          <!-- Timeline Item 1 -->
+          <div class="relative">
+            <div class="absolute -left-12 -mt-1 w-8 h-8 rounded-full bg-zinc-900 border-4 border-rose-500 flex items-center justify-center"></div>
+            <div class="glass-card p-6 glow-effect relative group">
+              <!-- Inner glow -->
+              <div class="absolute inset-0 bg-gradient-to-r from-rose-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-2xl"></div>
+              
+              <p class="font-mono text-rose-400 text-sm mb-1">Aug 2023 — Present</p>
+              <h4 class="text-xl font-bold text-white">Bachelor of Technology</h4>
+              <p class="text-zinc-300 mt-2 font-medium">Lovely Professional University Phagwara, Punjab</p>
+              <p class="text-zinc-400 text-sm mt-3">
+                Computer Science and Engineering<br>
+                <span class="text-rose-400 font-medium">CGPA: 6.92</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="relative">
+            <div class="absolute -left-12 -mt-1 w-8 h-8 rounded-full bg-zinc-900 border-4 border-amber-500 flex items-center justify-center"></div>
+            <div class="glass-card p-6 glow-effect relative group">
+              <div class="absolute inset-0 bg-gradient-to-r from-amber-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-2xl"></div>
+              <p class="font-mono text-amber-400 text-sm mb-1">Mar 2021 — May 2023</p>
+              <h4 class="text-xl font-bold text-white">Intermediate (PCM)</h4>
+              <p class="text-zinc-300 mt-2 font-medium">Sri Chaitanya Jr college Eluru, Andhra Pradesh</p>
+              <p class="text-zinc-400 text-sm mt-3">
+                <span class="text-amber-400 font-medium">Percentage: 94%</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="relative">
+            <div class="absolute -left-12 -mt-1 w-8 h-8 rounded-full bg-zinc-900 border-4 border-emerald-500 flex items-center justify-center"></div>
+            <div class="glass-card p-6 glow-effect relative group">
+              <div class="absolute inset-0 bg-gradient-to-r from-emerald-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-2xl"></div>
+              <p class="font-mono text-emerald-400 text-sm mb-1">Mar 2019 — May 2020</p>
+              <h4 class="text-xl font-bold text-white">Matriculation</h4>
+              <p class="text-zinc-300 mt-2 font-medium">Oxford EM School Eluru, Andhra Pradesh</p>
+              <p class="text-zinc-400 text-sm mt-3">
+                <span class="text-emerald-400 font-medium">Percentage: 100%</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding reveal">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold mb-12 flex items-center">
+          <span class="text-rose-500 font-mono text-xl mr-3">03.</span> Skills
+          <div class="h-[1px] bg-zinc-700 flex-grow ml-6"></div>
+        </h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Programming -->
+          <div class="glass-card p-8 glow-effect group relative overflow-hidden">
+            <div class="absolute -top-10 -right-10 text-rose-500/10 text-9xl transition-transform group-hover:scale-110 duration-500">
+              <i class="fas fa-code"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-6 text-white border-b border-rose-500/30 pb-2 inline-block">Programming</h3>
+            <ul class="space-y-4">
+              <li class="flex items-center"><i class="fab fa-python text-rose-400 w-6"></i> Python <span class="text-xs text-zinc-500 ml-2 bg-zinc-800 px-2 py-1 rounded">Basic</span></li>
+              <li class="flex items-center"><i class="fab fa-cuttlefish text-rose-400 w-6"></i> C++</li>
+              <li class="flex items-center"><i class="fab fa-js text-rose-400 w-6"></i> JavaScript</li>
+              <li class="flex items-center"><i class="fab fa-html5 text-rose-400 w-6"></i> HTML</li>
+              <li class="flex items-center"><i class="fab fa-css3-alt text-rose-400 w-6"></i> CSS & Tailwind</li>
+              <li class="flex items-center"><i class="fab fa-php text-rose-400 w-6"></i> PHP</li>
+            </ul>
+          </div>
+          
+          <!-- Tools -->
+          <div class="glass-card p-8 glow-effect group relative overflow-hidden">
+             <div class="absolute -top-10 -right-10 text-amber-500/10 text-9xl transition-transform group-hover:scale-110 duration-500">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-6 text-white border-b border-amber-500/30 pb-2 inline-block">Tools</h3>
+            <ul class="space-y-4">
+              <li class="flex items-center"><i class="fab fa-git-alt text-amber-400 w-6"></i> Git</li>
+              <li class="flex items-center"><i class="fab fa-github text-amber-400 w-6"></i> GitHub</li>
+              <li class="flex items-center"><i class="fas fa-laptop-code text-amber-400 w-6"></i> VS Code</li>
+              <li class="flex items-center"><i class="fas fa-database text-amber-400 w-6"></i> MySQL</li>
+              <li class="flex items-center"><i class="fas fa-rocket text-amber-400 w-6"></i> Postman</li>
+              <li class="flex items-center"><i class="fas fa-network-wired text-amber-400 w-6"></i> Cisco Packet Tracer</li>
+            </ul>
+          </div>
+          
+          <!-- Core Knowledge -->
+          <div class="glass-card p-8 glow-effect group relative overflow-hidden md:col-span-2 lg:col-span-1">
+             <div class="absolute -top-10 -right-10 text-blue-500/10 text-9xl transition-transform group-hover:scale-110 duration-500">
+              <i class="fas fa-brain"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-6 text-white border-b border-blue-500/30 pb-2 inline-block">Core Knowledge</h3>
+            <ul class="space-y-4">
+              <li class="flex items-center"><i class="fas fa-project-diagram text-blue-400 w-6"></i> Data Structures & Algorithms</li>
+              <li class="flex items-center"><i class="fas fa-cubes text-blue-400 w-6"></i> Object-Oriented Programming (OOPS)</li>
+              <li class="flex items-center"><i class="fas fa-server text-blue-400 w-6"></i> Database Management Systems</li>
+              <li class="flex items-center"><i class="fas fa-wifi text-blue-400 w-6"></i> Networking Fundamentals</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding bg-zinc-900/50 reveal">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold mb-12 flex items-center">
+          <span class="text-rose-500 font-mono text-xl mr-3">04.</span> Some Things I've Built
+          <div class="h-[1px] bg-zinc-700 flex-grow ml-6"></div>
+        </h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-10">
+          
+          <!-- Project 1 -->
+          <div class="glass-card overflow-hidden group flex flex-col h-full glow-effect">
+            <div class="h-48 bg-zinc-800 relative overflow-hidden flex items-center justify-center border-b border-white/5">
+              <div class="absolute inset-0 bg-rose-500/20 mix-blend-multiply group-hover:bg-transparent transition-colors z-10"></div>
+              <i class="fas fa-heartbeat text-6xl text-zinc-600 group-hover:scale-110 group-hover:text-rose-400 transition-all duration-300"></i>
+            </div>
+            <div class="p-8 flex flex-col flex-grow">
+              <div class="flex justify-between items-center mb-4">
+                <p class="text-rose-400 font-mono text-sm">Featured Project</p>
+                <a href="https://github.com/Durgeswarpedditi03/patient-monitoring-dashboard" target="_blank" class="text-zinc-400 hover:text-white transition-colors text-2xl hover:-translate-y-1 transform duration-200" title="View Source on GitHub"><i class="fab fa-github"></i></a>
+              </div>
+              <h3 class="text-2xl font-bold text-white mb-4 group-hover:text-rose-300 transition-colors">Patient Monitoring Dashboard</h3>
+              <div class="text-zinc-300 mb-6 flex-grow">
+                <ul class="list-disc pl-5 space-y-2">
+                  <li>Real-time patient vitals analysis</li>
+                  <li>Detects critical conditions instantly</li>
+                  <li>Instant alert visualization for medical staff</li>
+                </ul>
+              </div>
+              <ul class="flex flex-wrap gap-3 font-mono text-xs text-zinc-400 mt-auto">
+                <li class="bg-rose-500/10 px-3 py-1 rounded text-rose-300">HTML</li>
+                <li class="bg-rose-500/10 px-3 py-1 rounded text-rose-300">CSS</li>
+                <li class="bg-rose-500/10 px-3 py-1 rounded text-rose-300">JavaScript</li>
+                <li class="bg-rose-500/10 px-3 py-1 rounded text-rose-300">PHP</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="glass-card overflow-hidden group flex flex-col h-full glow-effect">
+            <div class="h-48 bg-zinc-800 relative overflow-hidden flex items-center justify-center border-b border-white/5">
+              <div class="absolute inset-0 bg-amber-500/20 mix-blend-multiply group-hover:bg-transparent transition-colors z-10"></div>
+              <i class="fas fa-robot text-6xl text-zinc-600 group-hover:scale-110 group-hover:text-amber-400 transition-all duration-300"></i>
+            </div>
+            <div class="p-8 flex flex-col flex-grow">
+              <div class="flex justify-between items-center mb-4">
+                <p class="text-amber-400 font-mono text-sm">Featured Project</p>
+                <a href="https://github.com/Durgeswarpedditi03/UI-UX-Chatbot" target="_blank" class="text-zinc-400 hover:text-white transition-colors text-2xl hover:-translate-y-1 transform duration-200" title="View Source on GitHub"><i class="fab fa-github"></i></a>
+              </div>
+              <h3 class="text-2xl font-bold text-white mb-4 group-hover:text-amber-300 transition-colors">UI/UX Design Chatbot</h3>
+              <div class="text-zinc-300 mb-6 flex-grow">
+                <ul class="list-disc pl-5 space-y-2">
+                  <li>AI-powered layout generator based on prompts</li>
+                  <li>Seamless external API integration</li>
+                  <li>Generates UI suggestions & frontend code directly</li>
+                </ul>
+              </div>
+              <ul class="flex flex-wrap gap-3 font-mono text-xs text-zinc-400 mt-auto">
+                <li class="bg-amber-500/10 px-3 py-1 rounded text-amber-300">Flask</li>
+                <li class="bg-amber-500/10 px-3 py-1 rounded text-amber-300">Tailwind CSS</li>
+                <li class="bg-amber-500/10 px-3 py-1 rounded text-amber-300">JavaScript</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications section -->
+    <section id="certifications" class="section-padding reveal">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold mb-10 flex items-center">
+          <span class="text-rose-500 font-mono text-xl mr-3">05.</span> Certifications
+          <div class="h-[1px] bg-zinc-700 flex-grow ml-6"></div>
+        </h2>
+          
+        <div class="space-y-6">
+          <div class="glass-card p-6 flex flex-col sm:flex-row gap-4 sm:items-center justify-between glow-effect">
+            <div class="flex gap-4 items-start">
+              <div class="bg-rose-500/20 p-3 rounded-lg text-rose-400">
+                <i class="fas fa-certificate text-xl"></i>
+              </div>
+              <div>
+                <h4 class="text-xl font-bold text-white">Mastering C and C++ Programming</h4>
+                <p class="text-zinc-400 mt-1">Board Infinity</p>
+                <p class="text-sm font-mono text-zinc-500 mt-2">Issued: Jun 2025 - Jul 2025</p>
+              </div>
+            </div>
+            <a href="/1_certificate.png" target="_blank" class="px-4 py-2 mt-4 sm:mt-0 text-sm font-medium border border-rose-500/50 text-rose-400 rounded-lg hover:bg-rose-500 hover:text-white transition-colors whitespace-nowrap">
+              View Certificate
+            </a>
+          </div>
+          
+          <div class="glass-card p-6 flex flex-col sm:flex-row gap-4 sm:items-center justify-between glow-effect">
+            <div class="flex gap-4 items-start">
+              <div class="bg-amber-500/20 p-3 rounded-lg text-amber-400">
+                <i class="fas fa-award text-xl"></i>
+              </div>
+              <div>
+                <h4 class="text-xl font-bold text-white">ChatGPT-4 Prompt Engineering: ChatGPT, Generative AI & LLM</h4>
+                <p class="text-zinc-400 mt-1">Infosys</p>
+                <p class="text-sm font-mono text-zinc-500 mt-2">Issued: Aug 2025</p>
+              </div>
+            </div>
+            <a href="/2_certificate.png" target="_blank" class="px-4 py-2 mt-4 sm:mt-0 text-sm font-medium border border-amber-500/50 text-amber-400 rounded-lg hover:bg-amber-500 hover:text-white transition-colors whitespace-nowrap">
+              View Certificate
+            </a>
+          </div>
+
+          <div class="glass-card p-6 flex flex-col sm:flex-row gap-4 sm:items-center justify-between glow-effect">
+            <div class="flex gap-4 items-start">
+              <div class="bg-blue-500/20 p-3 rounded-lg text-blue-400">
+                <i class="fas fa-brain text-xl"></i>
+              </div>
+              <div>
+                <h4 class="text-xl font-bold text-white">Build Generative AI Apps and Solutions with No-Code Tools</h4>
+                <p class="text-zinc-400 mt-1">Infosys</p>
+                <p class="text-sm font-mono text-zinc-500 mt-2">Issued: Aug 2025</p>
+              </div>
+            </div>
+            <a href="/3_certificate.png" target="_blank" class="px-4 py-2 mt-4 sm:mt-0 text-sm font-medium border border-blue-500/50 text-blue-400 rounded-lg hover:bg-blue-500 hover:text-white transition-colors whitespace-nowrap">
+              View Certificate
+            </a>
+          </div>
+
+          <div class="glass-card p-6 flex flex-col sm:flex-row gap-4 sm:items-center justify-between glow-effect">
+            <div class="flex gap-4 items-start">
+              <div class="bg-emerald-500/20 p-3 rounded-lg text-emerald-400">
+                <i class="fas fa-laptop-code text-xl"></i>
+              </div>
+              <div>
+                <h4 class="text-xl font-bold text-white">Legacy Responsive Web Design V8</h4>
+                <p class="text-zinc-400 mt-1">FreeCodeCamp</p>
+                <p class="text-sm font-mono text-zinc-500 mt-2">Issued: Oct 2023</p>
+              </div>
+            </div>
+            <a href="/4_certificate.png" target="_blank" class="px-4 py-2 mt-4 sm:mt-0 text-sm font-medium border border-emerald-500/50 text-emerald-400 rounded-lg hover:bg-emerald-500 hover:text-white transition-colors whitespace-nowrap">
+              View Certificate
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-zinc-900/50 reveal text-center min-h-[70vh] flex flex-col justify-center items-center relative">
+      <div class="max-w-2xl mx-auto w-full relative z-10">
+        <p class="text-rose-400 font-mono mb-4 text-lg">06. What's Next?</p>
+        <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Get In Touch</h2>
+        <p class="text-zinc-400 text-lg mb-12">
+          I'm currently looking for new opportunities, particularly in software development and web development roles. Whether you have a question or just want to say hi, my inbox is always open!
+        </p>
+        
+        <div class="bg-zinc-900/80 backdrop-blur-md p-8 rounded-2xl border border-white/10 shadow-2xl text-left max-w-lg mx-auto w-full">
+          <form class="space-y-6" id="contact-form" onsubmit="event.preventDefault();">
+            <div>
+              <label for="name" class="block text-sm font-medium text-zinc-300 mb-2">Name</label>
+              <input type="text" id="name" class="w-full bg-zinc-800/50 border border-zinc-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-rose-500 focus:ring-1 focus:ring-rose-500 transition-colors" placeholder="John Doe" required>
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium text-zinc-300 mb-2">Email</label>
+              <input type="email" id="email" class="w-full bg-zinc-800/50 border border-zinc-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-rose-500 focus:ring-1 focus:ring-rose-500 transition-colors" placeholder="john@example.com" required>
+            </div>
+            <div>
+              <label for="message" class="block text-sm font-medium text-zinc-300 mb-2">Message</label>
+              <textarea id="message" rows="4" class="w-full bg-zinc-800/50 border border-zinc-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-rose-500 focus:ring-1 focus:ring-rose-500 transition-colors" placeholder="Hello Durgeswar..." required></textarea>
+            </div>
+            <button type="submit" class="w-full bg-rose-600 hover:bg-rose-500 text-white font-bold py-3 px-4 rounded-lg transition-all transform hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(79,70,229,0.4)]">
+              Send Message
+            </button>
+          </form>
+          
+          <div class="mt-8 pt-8 border-t border-zinc-800 flex flex-col items-center">
+            <div class="w-full flex justify-center mb-6 gap-8">
+              <a href="https://github.com/Durgeswarpedditi03" target="_blank" class="text-zinc-400 hover:text-white transition-colors text-3xl hover:-translate-y-1 transform duration-200">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/durgeswar03/" target="_blank" class="text-zinc-400 hover:text-rose-400 transition-colors text-3xl hover:-translate-y-1 transform duration-200">
+                <i class="fab fa-linkedin"></i>
+              </a>
+            </div>
+            <div class="space-y-4">
+              <a href="mailto:durgeswarpeddinti@gmail.com" class="flex justify-center items-center text-zinc-400 hover:text-rose-400 transition-colors">
+                <i class="fas fa-envelope mr-3 text-xl"></i> durgeswarpeddinti@gmail.com
+              </a>
+              <div class="flex justify-center items-center text-zinc-400 hover:text-rose-400 transition-colors">
+                <i class="fas fa-phone mr-3 text-xl"></i> +91 8074891269
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-6 text-center text-slate-500 font-mono text-sm border-t border-white/5 relative z-10">
+      <div class="flex justify-center gap-6 mb-4 md:hidden">
+        <a href="https://github.com/Durgeswarpedditi03" target="_blank" class="text-zinc-400 hover:text-rose-400 transition-colors text-xl"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/durgeswar03/" target="_blank" class="text-zinc-400 hover:text-rose-400 transition-colors text-xl"><i class="fab fa-linkedin"></i></a>
+      </div>
+      <p>Designed & Built by Durgeswar Peddinti</p>
+      <p class="mt-1 opacity-60">© 2026 All Rights Reserved</p>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <button id="scrollToTopBtn" class="fixed bottom-8 right-8 bg-rose-600 hover:bg-rose-500 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg transform translate-y-20 opacity-0 transition-all duration-300 z-50 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(79,70,229,0.5)]">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
